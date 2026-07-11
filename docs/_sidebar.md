@@ -1,4 +1,4 @@
-- [Introduzione](Introduction.md)
+- [Introduction](Introduction.md)
 
 - Backend
   - [Overview](backend/Overview.md)
