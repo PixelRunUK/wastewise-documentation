@@ -21,5 +21,5 @@ This document serves as the technical sheet for **WasteWise**, an application de
 
 For any queries or support, please reach out to:
 
-* **[IWMI](https://iwmi.org/):** [iwmi-wastewise@cgiar.org](mailto:iwmi-wastewise@cgiar.org?subject=WasteWise)
+* **IWMI:** [iwmi-wastewise@cgiar.org](mailto:iwmi-wastewise@cgiar.org?subject=WasteWise)
 * **Pixelrun:** [hello@pixelrun.co.uk](mailto:hello=pixelrun.co.uk?subject=WasteWise)
